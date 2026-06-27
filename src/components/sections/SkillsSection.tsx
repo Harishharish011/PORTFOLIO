@@ -43,7 +43,11 @@ export function SkillsSection() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, ease: [0.25, 0.46, 0.45, 0.94], delay: 0.05 }}
           >
-            Building scalable digital experiences with modern technologies and a passion for clean, maintainable code.
+            <div className="bbSkillsEyebrow">SKILL SLOT</div>
+            <h2 className="bbSkillsHeading">Crafted with Modern Technologies</h2>
+            <p className="bbProjectsSupporting">
+              Building scalable digital experiences with modern technologies and a passion for clean, maintainable code.
+            </p>
           </MotionWrapper>
 
           <div className="bbSkillsGrid" role="list" aria-label="Technical skills">

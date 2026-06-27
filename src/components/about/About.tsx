@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import profileImage from '../../assets/prof-me.jpg';
 import './about.css';
 
 export function About() {
@@ -87,11 +88,15 @@ export function About() {
           viewport={{ once: true, margin: '-80px 0px -40px 0px' }}
           transition={{ duration: 0.6, delay: 0.05, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
-          {/* Placeholder visual (no stock imagery) */}
           <div className="bbAboutVisualInner">
             <div className="bbAboutVisualGlow" aria-hidden="true" />
             <div className="bbAboutVisualFrame" aria-hidden="true" />
-            <div className="bbAboutVisualLabel">Developer Workspace Placeholder</div>
+            <img
+              className="bbAboutVisualImage"
+              src={profileImage}
+              alt="Harish"
+              loading="lazy"
+            />
           </div>
         </motion.div>
       </div>

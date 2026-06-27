@@ -1,0 +1,318 @@
+/* Article details page scoped styles */
+
+.bbArticleDetailsRoot {
+  position: relative;
+  padding: 64px 0 88px;
+}
+
+.bbArticleDetailsSection {
+  position: relative;
+}
+
+.bbArticleDetailsBgWord {
+  position: absolute;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1200px, 140vw);
+  text-align: center;
+  font-size: clamp(54px, 9.6vw, 126px);
+  font-weight: 950;
+  letter-spacing: 0.14em;
+  color: rgba(147, 51, 234, 0.08);
+  text-shadow: 0 0 90px rgba(59, 130, 246, 0.1);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bbArticleDetailsHero {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  min-height: 300px;
+  padding: 28px;
+}
+
+.bbArticleDetailsHeroAccent {
+  position: absolute;
+  inset: -40px;
+  opacity: 0.22;
+  filter: blur(26px);
+  transform: rotate(-6deg);
+  background: radial-gradient(circle at 30% 20%, rgba(147, 51, 234, 0.35), transparent 60%),
+    radial-gradient(circle at 65% 40%, rgba(59, 130, 246, 0.25), transparent 60%);
+}
+
+.bbArticleDetailsHeroContent {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 14px;
+}
+
+.bbArticleDetailsHeroMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.bbArticleDetailsCategory {
+  font-size: 12px;
+  letter-spacing: 0.26em;
+  font-weight: 800;
+  color: rgba(147, 51, 234, 0.85);
+  text-transform: uppercase;
+}
+
+.bbArticleDetailsMetaDot {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(59, 130, 246, 0.85);
+  box-shadow: var(--glow-blue);
+}
+
+.bbArticleDetailsMetaText {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+}
+
+.bbArticleDetailsTitle {
+  margin: 0;
+  font-size: clamp(28px, 3.8vw, 46px);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+}
+
+.bbArticleDetailsSubtitle {
+  margin: 0;
+  max-width: 72ch;
+  color: var(--color-text-secondary);
+  line-height: 1.75;
+  font-size: 14px;
+}
+
+.bbArticleDetailsAuthorRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.bbArticleDetailsAuthorAvatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.03);
+  box-shadow: var(--glow-purple-small);
+}
+
+.bbArticleDetailsAuthorMeta {
+  display: flex;
+  flex-direction: column;
+}
+
+.bbArticleDetailsAuthorName {
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 850;
+}
+
+.bbArticleDetailsAuthorRole {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+}
+
+.bbArticleDetailsPublished {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+}
+
+.bbArticleDetailsLayout {
+  position: relative;
+  z-index: 1;
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 22px;
+  align-items: start;
+}
+
+.bbArticleDetailsContentBlock {
+  min-width: 0;
+}
+
+.bbArticleDetailsSidebar {
+  min-width: 0;
+}
+
+.bbArticleDetailsTags {
+  margin-top: 26px;
+}
+
+.bbArticlePlaceholderContent {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.bbArticlePlaceholderHeading {
+  margin: 0;
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.bbArticlePlaceholderParagraph {
+  margin: 0;
+  color: var(--color-text-secondary);
+  line-height: 1.85;
+  font-size: 14px;
+  max-width: 78ch;
+}
+
+.bbArticleCodeBlockPlaceholder {
+  margin-top: 22px;
+}
+
+.bbArticleCodePlaceholder {
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.02);
+  padding: 16px;
+}
+
+.bbArticleCodePlaceholderHeader {
+  display: flex;
+  justify-content: space-between;
+  color: rgba(148, 163, 184, 0.92);
+  font-weight: 850;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.bbArticleCodeDots {
+  letter-spacing: 0;
+}
+
+.bbArticleCodePre {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 13px;
+  line-height: 1.6;
+  overflow: auto;
+  white-space: pre;
+}
+
+.bbArticleRelatedPlaceholders {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bbArticleRelatedItem {
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.02);
+  padding: 14px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.bbArticleTagsRow {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.bbArticleTag {
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.03);
+  color: rgba(148, 163, 184, 0.92);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.bbArticleActionsPlaceholders {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bbArticleActionPlaceholder {
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.02);
+  padding: 14px;
+  color: rgba(255, 255, 255, 0.92);
+  opacity: 0.8;
+}
+
+.bbArticleDetailsBottomActions {
+  margin-top: 22px;
+  position: relative;
+  z-index: 1;
+}
+
+.bbArticleBackLink {
+  display: inline-flex;
+  padding: 12px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+/* Fallback */
+.bbArticleDetailsFallback {
+  padding: 72px 0;
+}
+
+.bbArticleDetailsFallbackTitle {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+.bbArticleDetailsFallbackText {
+  margin: 0;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+}
+
+.bbArticleDetailsFallbackActions {
+  margin-top: 18px;
+}
+
+@media (max-width: 980px) {
+  .bbArticleDetailsLayout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .bbArticleDetailsRoot {
+    padding: 52px 0 76px;
+  }
+
+  .bbArticleDetailsBgWord {
+    top: 18px;
+    font-size: clamp(46px, 12vw, 92px);
+  }
+
+  .bbArticleDetailsHero {
+    padding: 18px;
+    min-height: 260px;
+  }
+}
+

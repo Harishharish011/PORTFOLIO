@@ -51,6 +51,10 @@ export function ContactSection() {
                 LET&apos;S BUILD SOMETHING TOGETHER
               </div>
 
+              <h2 className="bbContactHeading bbContactHeading--hero">
+                Let&apos;s create something impactful
+              </h2>
+
               <MotionWrapper
                 className="bbContactHeroReveal"
                 initial={{ opacity: 0, y: 14 }}
@@ -60,10 +64,6 @@ export function ContactSection() {
                   ease: [0.25, 0.46, 0.45, 0.94],
                 }}
               >
-                <h2 className="bbContactHeading bbContactHeading--hero">
-                  Let&apos;s create something exceptional.
-                </h2>
-
                 <p className="bbContactSupporting bbContactSupporting--hero">
                   I enjoy collaborating with founders, teams, and creators who
                   care about building thoughtful digital experiences. Whether
