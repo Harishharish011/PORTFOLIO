@@ -1,0 +1,4 @@
+@import "./styles/globals.css";
+
+/* Design foundation entrypoint.
+   All tokens, base reset, and system utilities live in src/styles/*.css. */

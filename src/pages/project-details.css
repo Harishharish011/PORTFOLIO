@@ -1,0 +1,297 @@
+/* Project Details (Phase 10) - scoped foundation styles */
+
+.bbProjectDetailsRoot {
+  position: relative;
+  padding: 64px 0 88px;
+}
+
+.bbProjectDetailsSection {
+  position: relative;
+}
+
+.bbProjectDetailsContent {
+  position: relative;
+  z-index: 1;
+  padding-bottom: 24px;
+}
+
+/* Oversized background word */
+.bbProjectDetailsBgWord {
+  position: absolute;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1200px, 140vw);
+
+  text-align: center;
+  font-size: clamp(54px, 9.6vw, 126px);
+  font-weight: 950;
+  letter-spacing: 0.14em;
+
+  color: rgba(147, 51, 234, 0.08);
+  text-shadow: 0 0 90px rgba(59, 130, 246, 0.1);
+
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Hero */
+.bbProjectHero {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  min-height: 300px;
+  padding: 28px;
+}
+
+.bbProjectHeroAccent {
+  position: absolute;
+  inset: -40px;
+  opacity: 0.22;
+  filter: blur(26px);
+  transform: rotate(-6deg);
+}
+
+.bbProjectHeroContent {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 14px;
+}
+
+.bbProjectHeroCategory {
+  font-size: 12px;
+  letter-spacing: 0.26em;
+  font-weight: 800;
+  color: rgba(147, 51, 234, 0.85);
+}
+
+.bbProjectHeroTitle {
+  margin: 0;
+  font-size: clamp(28px, 3.8vw, 46px);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+}
+
+.bbProjectHeroSubtitle {
+  margin: 0;
+  max-width: 72ch;
+  color: var(--color-text-secondary);
+  line-height: 1.75;
+  font-size: 14px;
+}
+
+/* badges */
+.bbTechBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.03);
+  color: rgba(148, 163, 184, 0.96);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.bbProjectHeroTech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Layout blocks */
+.bbProjectDetailsBlock {
+  margin-top: 28px;
+}
+
+.bbProjectDetailsLead {
+  margin: 0;
+  color: var(--color-text-secondary);
+  line-height: 1.9;
+  font-size: 14px;
+  max-width: 78ch;
+}
+
+/* badges container */
+.bbProjectDetailsBadges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Challenge/solution two column */
+.bbChallengeSolution {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.bbChallengeSolutionCol {
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 18px 16px;
+}
+
+.bbCSLabel {
+  font-weight: 850;
+  letter-spacing: 0.16em;
+  font-size: 12px;
+  color: rgba(147, 51, 234, 0.86);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.bbCSList {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bbCSItem {
+  color: var(--color-text-secondary);
+  line-height: 1.75;
+  font-size: 14px;
+}
+
+/* Gallery grid */
+.bbGalleryGrid {
+  margin-top: 6px;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 14px;
+}
+
+.bbGalleryCard {
+  grid-column: span 6;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.02);
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+
+.bbGalleryCard:hover {
+  transform: translateY(-3px);
+  border-color: rgba(147, 51, 234, 0.28);
+  box-shadow: var(--shadow-glass), var(--glow-purple-small);
+}
+
+.bbGalleryImg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 16 / 9;
+  transform: scale(1.01);
+  transition: transform 240ms ease;
+}
+
+.bbGalleryCard:hover .bbGalleryImg {
+  transform: scale(1.04);
+}
+
+/* outcomes */
+.bbProjectDetailsOutcomes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bbProjectDetailsOutcomeLine {
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* actions */
+.bbProjectDetailsActions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+.bbProjectDetailsActionBtn {
+  padding-left: 18px;
+  padding-right: 18px;
+}
+
+.bbProjectDetailsBackBtn {
+  padding-left: 18px;
+  padding-right: 18px;
+}
+
+/* fallback */
+.bbProjectDetailsFallback {
+  padding: 72px 0;
+}
+
+.bbProjectDetailsFallbackCard {
+  margin-top: 0;
+}
+
+.bbProjectDetailsFallbackTitle {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+.bbProjectDetailsFallbackText {
+  margin: 0;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+}
+
+.bbProjectDetailsFallbackActions {
+  margin-top: 18px;
+}
+
+/* Tablet */
+@media (max-width: 980px) {
+  .bbChallengeSolution {
+    grid-template-columns: 1fr;
+  }
+
+  .bbGalleryCard {
+    grid-column: span 12;
+  }
+
+  .bbProjectHero {
+    padding: 20px;
+    min-height: 280px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 520px) {
+  .bbProjectDetailsRoot {
+    padding: 52px 0 76px;
+  }
+
+  .bbProjectDetailsBgWord {
+    top: 18px;
+    font-size: clamp(46px, 12vw, 92px);
+  }
+
+  .bbProjectHero {
+    padding: 18px;
+    min-height: 260px;
+  }
+
+  .bbProjectHeroSubtitle {
+    font-size: 13px;
+  }
+}
