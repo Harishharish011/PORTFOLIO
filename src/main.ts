@@ -14,6 +14,12 @@ import { ProjectsSection } from './components/sections/ProjectsSection.js';
 import { ContactSection } from './components/sections/ContactSection.js';
 import { Footer } from './components/Footer.js';
 import { ProjectDetails } from './pages/ProjectDetails.js';
+import { BlogsPage } from './pages/BlogsPage.js';
+import { BlogDetailsPage } from './pages/BlogDetailsPage.js';
+import { ArticlesPage } from './pages/ArticlesPage.js';
+import { ArticleDetailsPage } from './pages/ArticleDetailsPage.js';
+
+
 
 const rootEl = document.getElementById('app');
 
@@ -54,6 +60,26 @@ if (rootEl) {
               path: '/project/:id',
               element: React.createElement(ProjectDetails, null),
             }),
+            React.createElement(Route, {
+              path: '/blogs',
+              element: React.createElement(BlogsPage, null),
+            }),
+            React.createElement(Route, {
+              path: '/blogs/:slug',
+              element: React.createElement(BlogDetailsPage, null),
+            }),
+            React.createElement(Route, {
+              path: '/articles',
+              element: React.createElement(ArticlesPage, null),
+            }),
+            React.createElement(Route, {
+              path: '/articles/:slug',
+              element: React.createElement(ArticleDetailsPage, null),
+            }),
+
+
+
+
           ),
         ),
       ),

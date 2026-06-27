@@ -1,9 +1,12 @@
 import { AnimatePresence, motion } from 'framer-motion';
-import { navLinks, type NavKey } from './navLinks.js';
+import { navLinks, navRouteLinks, type NavKey } from './navLinks.js';
+import { useNavigate } from 'react-router-dom';
 import './navbar.css';
+
 
 export function MobileMenu({
   open,
+
   active,
   onNavigate,
 }: {
@@ -11,6 +14,9 @@ export function MobileMenu({
   active: NavKey;
   onNavigate: () => void;
 }) {
+  const navigate = useNavigate();
+
+
   return (
     <AnimatePresence>
       {open && (
@@ -37,9 +43,25 @@ export function MobileMenu({
                 <span className="bbMobileLinkUnderline" aria-hidden="true" />
               </button>
             ))}
+
+            {navRouteLinks.map((l) => (
+              <button
+                key={l.key}
+                type="button"
+                className="bbMobileLink"
+                onClick={() => {
+                  onNavigate();
+                  navigate(l.href);
+                }}
+              >
+                <span className="bbMobileLinkText">{l.label.toUpperCase()}</span>
+                <span className="bbMobileLinkUnderline" aria-hidden="true" />
+              </button>
+            ))}
           </div>
         </motion.aside>
       )}
     </AnimatePresence>
   );
 }
+

@@ -1,12 +1,36 @@
+import { useEffect, useState } from 'react';
 import { MotionWrapper } from '../animations/MotionWrapper.js';
 import { Container } from '../ui/Container.js';
-import { SectionTitle } from '../ui/SectionTitle.js';
-import { skills, type Skill } from '../../data/skills.js';
+
+import type { Skill } from '../../data/skills.js';
+import { getSkills } from '../../services/skillsService.js';
 
 import './skills.css';
 import { SkillCard } from './SkillCard.js';
 
 export function SkillsSection() {
+  const [data, setData] = useState<Skill[] | null>(null);
+
+  useEffect(() => {
+    let mounted = true;
+
+    getSkills()
+      .then((skills) => {
+        if (mounted) setData(skills);
+      })
+      .catch(() => {
+        // Preserve legacy UI even if service fails (should never happen for static provider).
+        if (mounted) setData([]);
+      });
+
+    return () => {
+      mounted = false;
+    };
+  }, []);
+
+
+  const skills = data ?? [];
+
   return (
     <section id="skills" className="bbSkills">
       <Container>
@@ -25,7 +49,7 @@ export function SkillsSection() {
           </MotionWrapper>
 
           <div className="bbSkillsGrid" role="list" aria-label="Technical skills">
-            {(skills as Skill[]).map((skill) => (
+            {skills.map((skill) => (
               <div key={skill.id} role="listitem" style={{ gridColumn: undefined }}>
                 <SkillCard skill={skill} />
               </div>
@@ -36,3 +60,4 @@ export function SkillsSection() {
     </section>
   );
 }
+

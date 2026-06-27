@@ -1,6 +1,6 @@
 import { MotionWrapper } from '../animations/MotionWrapper.js';
 import { Container } from '../ui/Container.js';
-import { SectionTitle } from '../ui/SectionTitle.js';
+
 import { projects, type Project } from '../../data/projects.js';
 
 import { ProjectCard } from './ProjectCard.js';

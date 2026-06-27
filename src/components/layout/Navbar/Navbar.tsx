@@ -2,12 +2,14 @@ import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { useActiveSection } from '../../../hooks/useActiveSection.js';
 import { useScrollNavbarState } from '../../../hooks/useScrollNavbarState.js';
-import { navLinks, type NavKey } from './navLinks.js';
+import { navLinks, navRouteLinks, type NavKey } from './navLinks.js';
 import { MobileMenu } from './MobileMenu.js';
+import { NavLinkItem } from './NavLinkItem.js';
 import './navbar.css';
 
 export function Navbar() {
   const { active } = useActiveSection();
+
   const { variant } = useScrollNavbarState();
 
   const [open, setOpen] = useState(false);
@@ -48,7 +50,17 @@ export function Navbar() {
                 <span className="bbNavLinkUnderline" aria-hidden="true" />
               </a>
             ))}
+
+            {navRouteLinks.map((l) => (
+              <NavLinkItem
+                key={l.key}
+                label={l.label}
+                href={l.href}
+                isActive={false}
+              />
+            ))}
           </div>
+
 
           <button
             type="button"
