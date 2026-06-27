@@ -5,9 +5,7 @@ export function About() {
   return (
     <section id="home" className="bbAbout">
       {/* Oversized background typography */}
-      <div className="bbAboutBgText" aria-hidden="true">
-        ABOUT
-      </div>
+
 
       <div className="bbAboutInner">
         <motion.div

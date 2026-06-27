@@ -13,9 +13,7 @@ export function ProjectsSection() {
     <section id="projects" className="bbProjects">
       <Container>
         <div className="bbProjectsInner">
-          <div className="bbProjectsBgText" aria-hidden="true">
-            PROJECTS
-          </div>
+
 
           <MotionWrapper
             className="bbProjectsHeader"

@@ -39,9 +39,7 @@ export function ContactSection() {
     <section id="contact" className="bbContact">
       <Container>
         <div className="bbContactInner">
-          <div className="bbContactBgText" aria-hidden="true">
-            CONNECT
-          </div>
+
 
           <MotionWrapper
             className="bbContactHeader fadeUp"

@@ -35,9 +35,7 @@ export function SkillsSection() {
     <section id="skills" className="bbSkills">
       <Container>
         <div className="bbSkillsInner">
-          <div className="bbSkillsBgText" aria-hidden="true">
-            SKILLS
-          </div>
+
 
           <MotionWrapper
             className="bbSkillsIntro"
