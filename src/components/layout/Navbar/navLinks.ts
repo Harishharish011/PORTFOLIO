@@ -1,4 +1,5 @@
-export type NavKey = 'home' | 'about' | 'skills' | 'projects' | 'contact';
+export type NavKey = 'home' | 'skills' | 'projects' | 'contact';
+
 
 // Separate routing entry so we don't disturb the hash-based active-section logic.
 export type NavRouteKey = 'blogs' | 'articles';
@@ -18,11 +19,11 @@ export type NavRouteLinkDef = {
 
 export const navLinks: NavLinkDef[] = [
   { key: 'home', label: 'Home', href: '#home' },
-  { key: 'about', label: 'About', href: '#about' },
   { key: 'skills', label: 'Skills', href: '#skills' },
   { key: 'projects', label: 'Projects', href: '#projects' },
   { key: 'contact', label: 'Contact', href: '#contact' },
 ];
+
 
 export const navRouteLinks: NavRouteLinkDef[] = [
   { key: 'blogs', label: 'Blogs', href: '/blogs' },

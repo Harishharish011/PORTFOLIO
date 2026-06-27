@@ -1,11 +1,11 @@
-/* Galaxy hero styles are now content-only.
-   The global GalaxyBackground lives at the application level. */
+/* Galaxy hero styles (kept for backward compatibility, Hero component now renders nothing) */
 
 .heroRoot {
   position: relative;
   min-height: 100vh;
   overflow: visible;
 }
+
 
 .heroContent {
   position: relative;

@@ -4,7 +4,7 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 
-import Hero from './components/hero/Hero.js';
+
 import { LenisProvider } from './lenis/LenisProvider.js';
 import GalaxyBackground from './components/background/GalaxyBackground.js';
 import { Navbar } from './components/layout/Navbar/Navbar.js';
@@ -46,9 +46,9 @@ if (rootEl) {
                 element: React.createElement(
                   React.Fragment,
                   null,
-                  React.createElement(Hero, null),
                   React.createElement(About, null),
                   React.createElement(SkillsSection, null),
+
                   React.createElement(ProjectsSection, null),
                   React.createElement(ContactSection, null),
                   React.createElement(Footer, null),
