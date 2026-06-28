@@ -16,12 +16,11 @@ import { Footer } from './components/Footer.js';
 import { ProjectDetails } from './pages/ProjectDetails.js';
 import { BlogsPage } from './pages/BlogsPage.js';
 import { BlogDetailsPage } from './pages/BlogDetailsPage.js';
-import { ArticlesPage } from './pages/ArticlesPage.js';
-import { ArticleDetailsPage } from './pages/ArticleDetailsPage.js';
-
+import { GithubPage } from './pages/GithubPage.js';
 
 
 const rootEl = document.getElementById('app');
+
 
 if (rootEl) {
   ReactDOM.createRoot(rootEl).render(
@@ -51,6 +50,8 @@ if (rootEl) {
 
                   React.createElement(ProjectsSection, null),
                   React.createElement(ContactSection, null),
+
+
                   React.createElement(Footer, null),
                 ),
               },
@@ -69,18 +70,16 @@ if (rootEl) {
               element: React.createElement(BlogDetailsPage, null),
             }),
             React.createElement(Route, {
-              path: '/articles',
-              element: React.createElement(ArticlesPage, null),
+              path: '/github',
+              element: React.createElement(GithubPage, null),
             }),
-            React.createElement(Route, {
-              path: '/articles/:slug',
-              element: React.createElement(ArticleDetailsPage, null),
-            }),
+
 
 
 
 
           ),
+
         ),
       ),
     ),

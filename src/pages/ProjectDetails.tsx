@@ -6,7 +6,7 @@ import { Button } from '../components/ui/Button.js';
 import { SectionTitle } from '../components/ui/SectionTitle.js';
 import { MotionWrapper } from '../components/animations/MotionWrapper.js';
 
-import { projects } from '../data/projects.js';
+import { getProjectBySlug } from '../services/projectsService.js';
 
 import { ProjectHero } from '../components/project/ProjectHero.js';
 import { TechnologyBadge } from '../components/project/TechnologyBadge.js';
@@ -21,7 +21,8 @@ export function ProjectDetails() {
 
   const project = useMemo(() => {
     if (!id) return undefined;
-    return projects.find((p) => p.id === id);
+    // Current route is /project/:id; treat it as slug for now.
+    return getProjectBySlug(id) as any;
   }, [id]);
 
   const handleBackToProjects = () => {
@@ -127,3 +128,4 @@ export function ProjectDetails() {
     </main>
   );
 }
+

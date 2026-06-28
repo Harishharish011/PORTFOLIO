@@ -1,13 +1,34 @@
 import { MotionWrapper } from '../animations/MotionWrapper.js';
 import { Container } from '../ui/Container.js';
 
-import { projects, type Project } from '../../data/projects.js';
+import { useEffect, useMemo, useState } from 'react';
 
 import { ProjectCard } from './ProjectCard.js';
 import './projects.css';
 
+import { getProjects } from '../../services/projectsService.js';
+import type { Project } from '../../types/projects.js';
+
 export function ProjectsSection() {
-  const featuredProjects = projects.filter((p) => p.featured);
+
+  const [projects, setProjects] = useState<Project[]>([]);
+
+
+  useEffect(() => {
+    let mounted = true;
+    getProjects().then((data) => {
+      if (!mounted) return;
+      setProjects(data);
+    });
+    return () => {
+      mounted = false;
+    };
+  }, []);
+
+  const featuredProjects = useMemo(
+    () => projects.filter((p) => p.featured),
+    [projects],
+  );
 
   return (
     <section id="projects" className="bbProjects">
@@ -41,3 +62,4 @@ export function ProjectsSection() {
     </section>
   );
 }
+
